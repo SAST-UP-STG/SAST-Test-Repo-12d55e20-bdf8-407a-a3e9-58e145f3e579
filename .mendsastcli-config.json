@@ -14,7 +14,7 @@
     "pythonEngineGeneration": 1,
     "cppEngineGeneration": 1,
     "goEngineGeneration": 1,
-    "swiftEngineGeneration": 1,
+    "swiftEngineGeneration": 2,
     "kotlinEngineGeneration": 1,
     "kotlinMobileEngineGeneration": 1,
     "groovyEngineGeneration": 1,
